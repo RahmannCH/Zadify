@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="public/readme-banner.png" alt="Banner Zadify, platform Al-Qur'an dan ibadah digital" width="100%" />
+  <img src="docs/readme/readme-banner.svg" alt="Banner Zadify, bekal digital untuk membaca Al-Qur'an dan menjaga rutinitas ibadah" width="100%" />
 </p>
 
 <p align="center">
-  <img src="public/zadify-logo.svg" alt="Logo Zadify" width="84" height="84" />
+  <img src="public/zadify-logo.svg" alt="Logo Zadify" width="120" height="120" />
 </p>
 
 <h1 align="center">Zadify</h1>
