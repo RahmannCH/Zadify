@@ -1,258 +1,244 @@
 <p align="center">
-  <img src="public/readme-banner.png" alt="Zadify Banner" width="100%" style="border-radius: 12px;" />
+  <img src="public/readme-banner.png" alt="Banner Zadify, platform Al-Qur'an dan ibadah digital" width="100%" />
 </p>
 
 <p align="center">
-  <img src="public/zadify-logo.svg" alt="Zadify Logo" width="84" height="84" />
+  <img src="public/zadify-logo.svg" alt="Logo Zadify" width="84" height="84" />
 </p>
 
 <h1 align="center">Zadify</h1>
 
 <p align="center">
-  <strong>The Comprehensive Digital Al-Qur'an Provision for Muslims</strong><br>
-  <em>Platform Super-App Islami All-in-One: Al-Qur'an Reader Pro, Murottal per Ayat, Jadwal Sholat, Kompas Kiblat 3D, Learn Academy, 6 Arcade Games, Kalkulator Syariat, dan Asisten AI.</em>
+  <strong>Bekal digital untuk membaca Al-Qur'an dan menjaga rutinitas ibadah.</strong><br>
+  <em>Baca mushaf, dengarkan murottal, cek jadwal sholat dan arah kiblat, belajar materi dasar, lalu catat progres tilawah dalam satu aplikasi web.</em>
 </p>
 
 <p align="center">
-  <a href="https://zadify.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-zadify.vercel.app-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-  <a href="https://github.com/RahmannCH/Zadify"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" /></a>
-  <a href="#-lisensi"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License" /></a>
+  <a href="https://zadify.vercel.app/"><strong>Buka Live Demo</strong></a> •
+  <a href="#modul-utama">Modul Utama</a> •
+  <a href="#cara-memakai">Cara Memakai</a> •
+  <a href="#menjalankan-lokal">Menjalankan Lokal</a> •
+  <a href="#status-dan-batasan">Status dan Batasan</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js_16.3-Turbopack-black?style=flat-square&logo=next.js" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React_19-087EA4?style=flat-square&logo=react" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript_5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Zustand_v5-IndexedDB-orange?style=flat-square" alt="Zustand" />
-  <img src="https://img.shields.io/badge/PWA-Offline_Ready-5A0FC8?style=flat-square&logo=pwa" alt="PWA" />
-</p>
+## Tentang Zadify
 
-<p align="center">
-  <a href="https://zadify.vercel.app/"><strong>🚀 Buka Aplikasi</strong></a> •
-  <a href="#-showcase-fitur--modul"><strong>✨ Showcase Modul</strong></a> •
-  <a href="#-arsitektur-sistem"><strong>🏛️ Arsitektur</strong></a> •
-  <a href="#-panduan-instalasi-lokal"><strong>⚙️ Instalasi</strong></a> •
-  <a href="#-struktur-direktori"><strong>📁 Direktori</strong></a>
-</p>
+Nama Zadify diambil dari kata *zad* yang berarti bekal. Aplikasi ini dibuat untuk membantu muslim menjadikan Al-Qur'an dan ibadah harian lebih mudah diakses dari browser, tanpa harus berpindah ke banyak aplikasi untuk kebutuhan yang saling berkaitan.
 
----
+Zadify adalah aplikasi web berbasis Next.js dan React. Demo publiknya tersedia di [zadify.vercel.app](https://zadify.vercel.app/).
 
-## 📑 Daftar Isi
-1. [Tentang Zadify](#-tentang-zadify)
-2. [Showcase Fitur & Modul](#-showcase-fitur--modul)
-3. [Arsitektur Sistem](#-arsitektur-sistem)
-4. [Tech Stack](#-tech-stack)
-5. [Struktur Direktori](#-struktur-direktori)
-6. [Panduan Instalasi Lokal](#-panduan-instalasi-lokal)
-7. [Progressive Web App (PWA)](#-progressive-web-app-pwa)
-8. [Kontribusi & Lisensi](#-lisensi)
+## Visualisasi Website
 
----
+Urutan visualnya mengikuti alur memakai Zadify: dashboard sebagai pintu masuk, reader Al-Fatihah untuk fitur inti, Skill Tree & Roadmap Belajar untuk progres belajar, jadwal sholat dan kiblat untuk rutinitas harian, pencarian ayat untuk eksplorasi, lalu Arcade dan Zad Mentor AI sebagai penutup gamifikasi.
 
-## 📖 Tentang Zadify
+![Dashboard Zadify dengan workspace ibadah, edukasi, dan tools](docs/readme/01-dashboard.svg)
 
-**Zadify** (berasal dari kata *Zad* / زاد yang bermakna bekal) dirancang sebagai bekal digital komprehensif bagi setiap muslim dalam menjalani rutinitas ibadah, pembelajaran syariat, dan penguatan literasi Al-Qur'an harian.
+*Dashboard sebagai pintu masuk modul ibadah, edukasi, dan tools dalam satu layar.*
 
-Dibangun dengan arsitektur **Next.js 16.3 (Turbopack)** dan **React 19**, Zadify menggabungkan ketelitian pembacaan mushaf bersanad (Tajweed visual 7 warna, terjemahan Kemenag RI, dan audio per-ayat) dengan gamifikasi Islami modern, analitik tilawah ala GitHub heatmap, serta kecerdasan buatan (*Zad Mentor AI*).
+![Reader Al-Fatihah dengan teks Arab bertajwid, transliterasi, terjemahan, dan tombol murottal per ayat](docs/readme/02-reader-al-fatihah.svg)
 
----
+*Reader Al-Fatihah: teks Arab, transliterasi Latin, terjemahan, dan kontrol murottal per ayat.*
 
-## ✨ Showcase Fitur & Modul
+![Skill Tree dan Roadmap Belajar dengan level dasar dan modul bertahap](docs/readme/03-skill-tree.svg)
 
-### 1. 📖 Al-Qur'an Reader Pro & Audio Murottal
-* **Tajweed 7 Warna Otomatis:** Deteksi hukum tajwid resmi (Qalqalah, Ghunnah, Mad Far'i, Mad Thobi'i, Ikhfa, Iqlab, Idgham) langsung pada teks Uthmani tanpa merusak layout.
-* **Transliterasi Latin Mengalir:** Bantuan bacaan fonetik latin per ayat dengan saklar toggle instan.
-* **Murottal Per-Ayat & Auto-Scroll:** Audio Syekh Mishari Rasyid Al-Afasy per ayat dengan animasi gulir otomatis mengikuti lantunan bacaan.
-* **Dynamic Island Audio Pill:** Bar kontrol audio melayang responsif di atas layar saat bernavigasi antar halaman.
-* **Ekspor Gambar Ayat (Native Canvas 2D):** Buat kartu kutipan ayat estetik resolusi tinggi format PNG tanpa watermark library pihak ketiga.
+*Skill Tree & Roadmap Belajar: jalur materi bertahap dari level dasar.*
 
-### 2. 🕌 Jadwal Sholat, Syuruq & Kompas Kiblat 3D
-* **Waktu Sholat Presisi:** Subuh, Terbit (Syuruq), Dhuha, Dzuhur, Ashar, Maghrib, Isya, hingga Qiyamul Lail (Tengah Malam).
-* **Kompas Kiblat Sensorik 3D:** Menggunakan Hardware Device Orientation API dengan visual Ka'bah 3D real-time.
-* **Dual-Mode Lokasi:** GPS otomatis atau penentuan manual 25+ kota besar di Indonesia.
-* **Pelacak Sholat Wajib & Sunnah:** Checklist sholat fardhu berjamaah dan amalan sunnah (Dhuha, Tahajjud, Rawatib) berhadiah Zad Points (ZP).
+![Jadwal sholat dan arah kiblat dengan countdown sholat berikutnya](docs/readme/04-jadwal-kiblat.svg)
 
-### 3. 🗓️ Kalender Hijriyah & 18 Hari Besar Islam
-* **Lembar Penanggalan Realistis:** Algoritma penanggalan Hijriyah akurat (Ummul Qura) tanpa dependensi library eksternal.
-* **3D Flip Card Hari Besar:** 18 momentum agung Islam (Idul Fitri, Idul Adha, Nisfu Sya'ban, Asyura, Maulid Nabi, dll.) yang dapat dibalik untuk melihat dalil, sejarah, dan amalan sunnah yang dianjurkan.
+*Jadwal sholat harian, amalan sunnah, dan kompas arah kiblat. Kompas aktif sesudah izin sensor perangkat diberikan.*
 
-### 4. 🎓 Learn Academy (Jalur Belajar Mualaf & Pemula)
-* **9 Modul Terstruktur:** Mulai dari Rukun Iman, Fiqih Wudhu, Tata Cara Sholat, hingga Adab & Muamalah.
-* **Alur Belajar 3 Sesi:**
-  1. *Virtual Class:* Rangkuman materi komprehensif + video YouTube terverifikasi.
-  2. *Uji Pemahaman:* Kuis interaktif 4 pertanyaan dengan ambang kelulusan minimal 70%.
-  3. *Kelulusan:* Layar selebrasi animasi + reward 50 ZP per modul.
+![Pencarian ayat kata Sabar dengan hasil ter-highlight](docs/readme/05-pencarian-ayat.svg)
 
-### 5. ⚖️ Kalkulator Syariat Komprehensif
-* **Zakat Multi-Kategori:** Kalkulator Zakat Mal, Profesi, Fitrah, dan Emas/Perak terkalibrasi nishab harga emas dunia.
-* **Waris Faraid Berdasarkan Surah An-Nisa:** Perhitungan warisan otomatis mencakup furudh dzawil arham, 'ashabah, hingga kasus khusus *Gharrawain* dan pembagian anak perempuan.
-* **Haji & Umroh Savings Planner:** Proyeksi inflasi masa depan, kalkulasi potongan tabungan bulanan, tracking streak, dan checklist 8 etape rukun haji.
+*Pencarian ayat berdasarkan terjemahan dan teks Arab, dengan kata kunci ter-highlight pada hasil.*
 
-### 6. 🕹️ 6 Arcade Games & PvP Arena
-* **Trivia Islami:** Kuis adaptif 3 fase berbasis tema Sirah Nabawiyah dan Al-Qur'an.
-* **PvP Arena 1v1:** Mode tanding pengetahuan Islami melawan bot cerdas dengan reward Zad Points.
-* **Harf-le (Wordle Arab):** Tebak kosakata bahasa Arab 5 huruf dengan indikator warna harian.
-* **Tebak Ayat & Sambung Ayat:** Uji hafalan dengan menyusun dan menyambung potongan ayat acak.
-* **Tajwid Ninja:** Tantangan cepat menentukan hukum tajwid potongan kata sebelum waktu habis.
-* **Leaderboard & Liga:** Sistem pemeringkatan liga Bronze, Silver, Gold, Diamond, hingga Master.
+![Arcade Islami dan panel Zad Mentor AI](docs/readme/06-arcade-zad-mentor.svg)
 
-### 7. 🔍 Smart Search Engine Berbasis Frasa
-* **Pencarian Luas 30 Juz:** Mesin pencari internal yang membedah arti, tafsir, maupun kata Arab secara instan.
-* **Stopword Bypass:** Tetap menemukan kata penghubung umum ("jika", "maka", "apabila") tanpa terhalang filter stopword API.
-* **Highlighter Emas Sinkron:** Penyorotan kata kunci tepat sasaran pada terjemahan bahasa Indonesia dan teks Arab.
+*Arcade Islami untuk latihan sambil bermain, ditemani panel Zad Mentor AI. Jawaban AI adalah bantuan belajar, bukan fatwa.*
 
-### 8. 📊 Tilawah Heatmap Analytics
-* **GitHub-Style Contribution Grid:** Matriks visual 70 hari pencatatan tilawah dan progres membaca per surah.
-* **Khatam Tracker:** Estimasi waktu penyelesaian khatam 30 juz berdasarkan rata-rata bacaan harian.
+## Modul Utama
 
-### 9. 🤖 Zad Mentor AI Companion
-* **Asisten Chatbot Cerdas:** Terintegrasi langsung dengan model Google Gemini AI (`gemini-1.5-flash`).
-* **Persona Rujukan Shahih:** Menjawab pertanyaan fiqih, tafsir ayat, dan adab harian dengan referensi dalil Al-Qur'an dan Sunnah shahih.
-* **Floating Bubble Interface:** Desain melayang interaktif yang dapat diakses dari seluruh modul tanpa refresh halaman.
+### Al-Qur'an dan Murottal
 
----
+- Membaca teks Al-Qur'an per surah dan ayat dari Quran.com API v4.
+- Bantuan tajwid visual dengan legenda tujuh kelompok hukum, transliterasi Latin, dan terjemahan.
+- Audio murottal per ayat dan per surah. Pilihan qari pada source mencakup Mishari Rashid al-Afasy, Abdul Basit Abdul Samad, Abu Bakr al-Shatri, Maher Al Muaiqly, dan Saad al-Ghamdi.
+- Membuat, mengunduh, dan membagikan kartu kutipan ayat sebagai gambar.
+- Mengunduh surah untuk disimpan di IndexedDB perangkat, sesuai dukungan browser.
 
-## 🏛️ Arsitektur Sistem
+### Jadwal Sholat dan Kiblat
+
+- Jadwal sholat harian dari Aladhan API, termasuk Terbit atau Syuruq.
+- Lokasi GPS atau pilihan manual 25 kota Indonesia. Koordinat bawaan source adalah Banjarbaru.
+- Kompas kiblat memakai geolokasi dan sensor orientasi perangkat bila browser dan perangkat mendukungnya.
+- Checklist harian dan tracker amalan sunnah, termasuk Dhuha dan rekomendasi puasa sunnah.
+
+### Kalender Hijriyah
+
+- Widget tanggal Hijriyah pada beranda dan tanggal Hijriyah pada halaman jadwal sholat.
+- Daftar 18 momen Islam pada source, dari Tahun Baru Hijriyah sampai Hari Tasyrik, dengan navigasi momen berikutnya.
+- Ini widget dan pengingat, bukan halaman kalender Hijriyah penuh.
+
+### Skill Tree & Roadmap Belajar
+
+- Sembilan modul belajar pada source: Rukun Iman dan Islam, tata cara bersuci, panduan sholat, huruf hijaiyah, tajwid dasar, adab dan doa harian, sirah nabi, tafsir ayat populer, serta fikih muamalah.
+- Delapan belas subtopik materi dan kuis pemahaman pada tiap modul.
+- Level dan progres belajar sebagai penanda perjalanan.
+
+### Kalkulator Syariat
+
+- Kalkulator zakat.
+- Kalkulator waris faraid.
+- Perencana tabungan haji dan umroh.
+
+Hasil kalkulator adalah alat bantu hitung. Untuk keputusan zakat, waris, atau ibadah yang berdampak besar, tetap periksa kembali ke sumber syariat dan pihak yang kompeten.
+
+### Game dan Latihan
+
+- Enam game arcade pada hub: Tebak Ayat, Sambung Ayat, Trivia Islam, Wordle Islami, Memory Match, dan Tajwid Ninja.
+- Mode PvP Quiz Arena sebagai route tanding terpisah.
+- Zad Points, pencapaian, dan leaderboard sebagai lapisan gamifikasi.
+
+### Pencarian Al-Qur'an
+
+- Mencari kata atau frasa melalui proxy `/api/search` ke Quran.com API v4.
+- Menyorot hasil yang cocok agar ayat tujuan lebih cepat ditemukan.
+- Fallback exact phrase untuk kata umum yang tidak memberi hasil pada pencarian utama.
+
+### Progres Tilawah
+
+- Heatmap konsistensi tilawah dan ibadah 70 hari terakhir.
+- Ringkasan mingguan, streak, dan pelacak target khatam berdasarkan progres bacaan.
+
+### Zad Mentor AI
+
+- Asisten percakapan untuk membantu bertanya seputar Al-Qur'an, fiqih, dan adab.
+- Source memakai Google Generative AI dengan model `gemini-3.6-flash`, riwayat percakapan terbatas, dan rate limit 15 request per menit per IP pada memori server.
+- Jawaban AI adalah bantuan belajar, bukan fatwa. Periksa kembali dalil dan konteksnya sebelum dijadikan pegangan.
+
+## Cara Memakai
+
+1. Buka [zadify.vercel.app](https://zadify.vercel.app/).
+2. Pilih modul dari beranda, misalnya Al-Qur'an, Jadwal Sholat, Skill Tree & Roadmap Belajar, atau Kalkulator.
+3. Untuk membaca, buka surah lalu pilih ayat. Gunakan kontrol audio bila ingin mendengarkan murottal.
+4. Untuk jadwal sholat dan kiblat, izinkan akses lokasi atau pilih lokasi secara manual. Kompas membutuhkan sensor perangkat dan izin browser.
+5. Untuk belajar, selesaikan materi lalu kerjakan kuisnya.
+6. Untuk bertanya ke Zad Mentor AI, tulis pertanyaan yang spesifik dan periksa kembali rujukan pada jawabannya.
+
+## Teknologi
+
+| Bagian | Teknologi | Kegunaan |
+|---|---|---|
+| Framework | Next.js 16.3.0 | Routing, rendering, dan API route |
+| Antarmuka | React 19.2.8 dan React DOM 19.2.8 | Komponen dan interaksi pengguna |
+| Bahasa | TypeScript 5 | Tipe data dan pemeriksaan statis |
+| Styling | Tailwind CSS 4 | Utility styling dan design token |
+| Animasi | Framer Motion 12.43.0 | Transisi dan animasi antarmuka |
+| State | Zustand 5.0.14 | State global aplikasi |
+| AI | Google Generative AI SDK 0.24.1 | Integrasi Zad Mentor AI |
+| Data Al-Qur'an | Quran.com API v4 | Surah, ayat, terjemahan, recitation, dan pencarian |
+| Jadwal sholat | Aladhan API | Waktu sholat berdasarkan koordinat dan metode perhitungan source |
+| Penyimpanan lokal | Zustand, IndexedDB, localStorage fallback | Progres, pengaturan, storage berat, dan surah unduhan |
+| PWA | Web App Manifest dan Service Worker | Instalasi standalone dan cache rute/aset penting |
+| Deployment | Vercel | Hosting demo publik |
+
+Versi di atas mengikuti `package.json` pada audit 26 Desember 2026. Tanda rentang versi pada dependency tidak ditulis sebagai versi terkunci.
+
+## Arsitektur
 
 ```text
-+-----------------------------------------------------------------------------------+
-|                                 CLIENT BROWSER                                    |
-|  [Next.js 16 App Router] <---> [React 19 Server/Client Components]                |
-|  [Framer Motion 12]      <---> [Tailwind CSS v4 & Base UI Design Tokens]         |
-+-----------------------------------------------------------------------------------+
-                                         |
-             +---------------------------+---------------------------+
-             |                                                       |
-             v                                                       v
-+--------------------------+                               +------------------------+
-|    SERVICE WORKER        |                               |   STATE MANAGEMENT     |
-|   (public/sw.js)         |                               |   (Zustand v5)         |
-|  * Cache-First (Assets)  |                               |  * Quran / Audio Store |
-|  * SWR (Next Chunks)     |                               |  * Prayer / Sunnah     |
-|  * Network-First (Pages) |                               |  * Gamification (ZP)   |
-|  * Fallback Offline AI   |                               |  * IndexedDB / Persist |
-+--------------------------+                               +------------------------+
-             |                                                       |
-             +---------------------------+---------------------------+
-                                         |
-                                         v
-+-----------------------------------------------------------------------------------+
-|                                NEXT.JS BACKEND (API)                              |
-|  * /api/chat     --> Google Gemini 1.5 Flash (Rate Limited: 15 req/min/IP)        |
-|  * /api/search   --> Quran.com Proxy API (Stopword bypass + Arabic Matcher)      |
-+-----------------------------------------------------------------------------------+
-                                         |
-             +---------------------------+---------------------------+
-             |                                                       |
-             v                                                       v
-+--------------------------+                               +------------------------+
-|    QURAN.COM CDN & API   |                               |   GOOGLE GEMINI API    |
-|  * Uthmani Tajweed Text  |                               |  * Zad Mentor AI Core  |
-|  * Alafasy MP3 Audio     |                               |  * Fiqh & Adab Answers |
-+--------------------------+                               +------------------------+
+Pengguna
+  -> Next.js App Router dan komponen React
+  -> Zustand store untuk progres, audio, belajar, sholat, dan gamifikasi
+  -> IndexedDB untuk storage berat dan surah unduhan, localStorage sebagai fallback
+  -> API route Zadify
+       -> Quran.com API v4 untuk data dan pencarian Al-Qur'an
+       -> Aladhan API untuk jadwal sholat
+       -> Google Gemini untuk Zad Mentor AI
+  -> Service Worker untuk cache aset, chunk, dan fallback navigasi offline
 ```
 
----
+## Struktur Direktori
 
-## 🛠️ Tech Stack
-
-| Kategori | Teknologi | Kegunaan |
-| :--- | :--- | :--- |
-| **Framework** | Next.js 16.3 (Turbopack) | App Router, Server Components, Route Handlers |
-| **UI Library** | React 19 | State, Actions, Transition, Dynamic Imports |
-| **Language** | TypeScript 5 | Type Safety ketat di seluruh 57 rute |
-| **Styling** | Tailwind CSS v4 | CSS Variables, Performance Engine, Zero-Runtime |
-| **Components** | shadcn/ui (Base UI) | Dialog, Drawer, Tooltip, Sheet, Progress Bar |
-| **Animations** | Framer Motion v12 | Transisi halaman, 3D Flip Card, Tab slide |
-| **State** | Zustand v5 + IndexedDB | Manajemen state global offline-first |
-| **Audio Engine** | Singleton Web Audio | Pemutaran murottal ayat, SFX game arcade |
-| **AI Integration**| Google Gemini API | Model `gemini-1.5-flash` dengan rate limiter internal |
-| **Deployment** | Vercel | CI/CD otomatis dari branch `master` |
-
----
-
-## 📁 Struktur Direktori
+Struktur berikut cocok dengan tree source yang diaudit pada 26 Desember 2026:
 
 ```text
 Zadify/
-├── public/                     # Aset statis, ikon PWA, logo, audio sfx
-│   ├── zadify-logo.svg         # Logo resmi Zadify
-│   ├── readme-banner.png       # Banner showcase GitHub
-│   └── sw.js                   # Service Worker cache offline
+├── public/              # Banner, logo, ikon PWA, manifest.json, sw.js
 ├── src/
-│   ├── app/                    # Next.js App Router (57+ rute)
-│   │   ├── api/                # API route handlers (chat, search)
-│   │   ├── calculator/         # Faraid waris, zakat, haji-umroh
-│   │   ├── games/              # Trivia, harf-le, pvp, sambung-ayat
-│   │   ├── kids/               # Kisah 15 nabi, edukasi gender/fitrah
-│   │   ├── learn/              # Learn academy 9 modul & quiz
-│   │   ├── prayer-times/       # Jadwal sholat & kompas kiblat
-│   │   ├── quran/              # Mushaf Al-Qur'an 30 juz
-│   │   ├── surah/[id]/         # Detail pembacaan per surah
-│   │   ├── analytics/          # Heatmap tilawah 70 hari
-│   │   └── page.tsx            # Beranda hub bento-grid
-│   ├── components/             # Reusable UI components
-│   │   ├── quran/              # AyahCard, TajweedText, MurottalPlayer
-│   │   ├── prayer/             # PrayerClock, QiblaCompass3D
-│   │   ├── layout/             # Header, BottomNav, DynamicIsland
-│   │   └── ui/                 # shadcn base primitives
-│   ├── data/                   # Data lokal statis (doa, asmaul husna, surah)
-│   ├── hooks/                  # Custom hooks (audio, geolocation, store)
-│   ├── lib/                    # Engine tajweed, arabic matcher, sfx singleton
-│   └── store/                  # Zustand stores (bookmark, audio, gamification)
-├── package.json
-└── tailwind.config.ts
+│   ├── app/             # Route halaman dan API route Next.js
+│   ├── components/      # Komponen home, layout, prayer, quran, dua, settings, ui
+│   ├── data/            # Asmaul Husna, doa, bank soal kuis dan trivia
+│   ├── hooks/           # Hook store dan tema waktu
+│   ├── lib/             # API, parser tajwid, IndexedDB, offline Quran, utilitas
+│   ├── store/           # Store Zustand per domain
+│   └── types/           # Tipe Quran dan prayer
+├── components.json      # Konfigurasi komponen
+├── eslint.config.mjs    # Konfigurasi ESLint
+├── next.config.ts       # Konfigurasi Next.js
+├── package.json         # Dependency dan script
+├── package-lock.json    # Lockfile npm
+├── postcss.config.mjs   # Konfigurasi PostCSS dan Tailwind CSS 4
+└── tsconfig.json        # Konfigurasi TypeScript
 ```
 
----
+## Menjalankan Lokal
 
-## ⚙️ Panduan Instalasi Lokal
+### Prasyarat
 
-Ikuti langkah-langkah berikut untuk menjalankan Zadify di lingkungan pengembangan lokal:
+- Node.js dan npm.
+- Kunci API Google Gemini bila ingin memakai fitur Zad Mentor AI secara lokal.
 
-### 1. Clone Repositori
+### Instalasi
+
 ```bash
 git clone https://github.com/RahmannCH/Zadify.git
 cd Zadify
-```
-
-### 2. Pasang Dependencies
-```bash
 npm install
 ```
 
-### 3. Konfigurasi Environment Variable
-Buat file `.env.local` pada direktori root projek dan masukkan kunci API Google Gemini Anda:
+### Konfigurasi
+
+Buat file `.env.local` di root project untuk fitur AI:
+
 ```env
-GEMINI_API_KEY=kunci_api_gemini_anda_disini
+GEMINI_API_KEY=isi_kunci_api_sendiri
 ```
 
-### 4. Jalankan Server Pengembangan
+Jangan commit `.env.local` dan jangan membagikan nilai kunci API ke publik.
+
+### Jalankan Development Server
+
 ```bash
 npm run dev
 ```
 
-Buka browser dan akses `http://localhost:3000`. Aplikasi siap digunakan.
+Buka `http://localhost:3000` di browser.
 
----
+### Script yang Tersedia
 
-## 📱 Progressive Web App (PWA)
+| Perintah | Kegunaan |
+|---|---|
+| `npm run dev` | Menjalankan development server |
+| `npm run build` | Membuat build production |
+| `npm run start` | Menjalankan hasil build production |
+| `npm run lint` | Menjalankan ESLint |
 
-Zadify dapat diinstal langsung ke perangkat Android, iOS, Windows, maupun macOS layaknya aplikasi native:
-1. Akses [zadify.vercel.app](https://zadify.vercel.app/) melalui Chrome atau Safari.
-2. Klik tombol **"Install"** atau **"Add to Home Screen"**.
-3. Aplikasi siap diakses secara offline dengan caching Service Worker cerdas.
+Belum ada script test pada `package.json` yang diaudit.
 
----
+## Status dan Batasan
 
-## 📄 Lisensi
+- Demo publik berjalan di Vercel pada domain `zadify.vercel.app`.
+- Fitur AI membutuhkan konfigurasi kunci API dan koneksi ke layanan Google Gemini.
+- Kompas kiblat bergantung pada sensor, izin browser, dan kalibrasi perangkat.
+- Jadwal sholat bergantung pada lokasi dan metode perhitungan yang dipakai aplikasi.
+- PWA punya manifest standalone, ikon 192 dan 512, serta service worker yang precache rute penting, cache-first aset statis, stale-while-revalidate chunk Next.js, dan network-first navigasi dengan fallback cache. Itu bukan janji semua fitur dan data tersedia offline. Instalasi dan perilaku offline tetap perlu diuji di perangkat nyata sebelum disebut offline ready penuh.
+- Rate limit Zad Mentor disimpan di memori proses server, jadi batasnya bisa reset saat instance berganti dan tidak sama dengan rate limit terdistribusi.
+- Homepage repo GitHub masih menunjuk domain lama. Domain demo kanonis README ini adalah zadify.vercel.app.
 
-Projek ini didistribusikan di bawah lisensi **MIT License**. Lihat file [LICENSE](LICENSE) untuk informasi selengkapnya.
+## Lisensi
 
----
+Zadify dirilis dengan [Lisensi MIT](LICENSE). Kamu boleh memakai, menyalin, mengubah, dan mendistribusikan software ini, termasuk untuk keperluan komersial, selama pemberitahuan copyright dan teks lisensi MIT tetap disertakan. Software ini disediakan apa adanya tanpa garansi.
 
-<p align="center">
-  Dibuat dengan kesungguhan oleh <a href="https://github.com/RahmannCH"><strong>Rahman CH</strong></a><br>
-  <em>Semoga menjadi amal jariyah dan bekal kebaikan bagi umat Islam di seluruh dunia.</em>
-</p>
+## Penutup
+
+Dibuat oleh [Rahman CH](https://github.com/RahmannCH). Semoga Zadify bermanfaat sebagai bekal belajar dan ibadah sehari hari.
